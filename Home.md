@@ -16,13 +16,13 @@ Empty string `""` becomes base path.
 | LoCon | `models_path`/LyCORIS or `--lyco_dir`,`--lyco_dir_backcompat` setting |  |
 | Hypernetwork | `models_path`/hypernetworks or `--hypernetwork_dir` setting |  |
 | AestheticGradient | extensions/stable-diffusion-webui-aesthetic-gradients/aesthetic_embeddings |  |
-| Controlnet | `models_path`/ControlNet |  |
-| Upscaler | `models_path`/OtherModels/Upscaler |  |
-| MotionModule | `models_path`/OtherModels/MotionModule |  |
-| Poses | `models_path`/OtherModels/Poses |  |
-| Wildcards | `models_path`/OtherModels/Wildcards |  |
-| Workflows | `models_path`/OtherModels/Workflows |  |
-| Other | `models_path`/OtherModels/Other |  |
+| Controlnet | `models_path` |  |
+| Upscaler | `models_path` |  |
+| MotionModule | `models_path` |  |
+| Poses | `models_path` |  |
+| Wildcards | `models_path` |  |
+| Workflows | `models_path` |  |
+| Other | `models_path` |  |
 ## Example
 Default setting example
 ```
