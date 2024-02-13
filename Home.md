@@ -44,4 +44,10 @@ Default setting example
 }
 ```
 
+Save LoCon type models to `models/Lora/LyCORIS` folder.
+```
+{
+  "LoCon": "../Lora/LyCORIS"
+}
+```
 
