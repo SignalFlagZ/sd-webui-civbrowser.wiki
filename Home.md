@@ -23,7 +23,7 @@ Empty string `""` becomes base path.
 | Wildcards | `models_path` |  |
 | Workflows | `models_path` |  |
 | Other | `models_path` |  |
-## Example
+## Examples
 Default setting example
 ```
 {
