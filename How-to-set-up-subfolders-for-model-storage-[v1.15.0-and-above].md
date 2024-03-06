@@ -14,3 +14,4 @@ Subfolders can be set by referring to model information. The model information c
 | `{{BASEMODEL}}/.{{NSFW}}` | Default for backwards compatibility.<br>like `_SDXL_1_0/.nsfw` or `_Pony` or no subfolders   |
 | `{{BASEMODEL}}/{{NSFW}}` | like `SDXL_1_0/nsfw` or `Pony` |
 | `{{BASEMODEL}}/{{NSFW}}/{{USERNAME}}` | like `SDXL_1_0/nsfw/UPLODER-NAME` or `SDXL_1_0/UPLODER-NAME` |
+| `any/{{BASEMODEL}}/folder` | like `any/SDXL_1_0/folder` or `any/Pony/folder` |
