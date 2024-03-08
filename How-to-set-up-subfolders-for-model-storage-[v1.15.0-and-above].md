@@ -6,12 +6,13 @@ Subfolders can be set by referring to model information. The model information c
 | BASEMODELbkCmpt | Base model becomes subfolder name. Spaces are replaced with `_`. This key is for backwards compatibility. In case of SD version 1, a subfolder are not created. |
 | NSFW | For NSFW models, an `nsfw` subfolder will be created. Otherwise, subfolders will not be created. |
 | USERNAME | Creator username becomes subfolder name. Characters that cannot be used in file name are replaced with `_`. |
+| MODELNAME | Model name becomes subfolder name. |
 | MODELID | Model ID becomes subfolder name. |
 | VERSIONID | Version ID becomes subfolder name. Spaces are replaced with `_` |
 # Examples
 | example | description |
 | ---- | ---- |
-| `{{BASEMODEL}}/.{{NSFW}}` | Default for backwards compatibility.<br>like `_SDXL_1_0/.nsfw` or `_Pony` or no subfolders   |
+| `{{BASEMODEL}}/.{{NSFW}}/{{MODELNAME}}` | Default for backwards compatibility.<br>like `_SDXL_1_0/.nsfw/[MODEL-NAME]` or `_Pony/[MODEL-NAME]` or `[MODEL-NAME]`   |
 | `{{BASEMODEL}}/{{NSFW}}` | like `SDXL_1_0/nsfw` or `Pony` |
-| `{{BASEMODEL}}/{{NSFW}}/{{USERNAME}}` | like `SDXL_1_0/nsfw/UPLODER-NAME` or `SDXL_1_0/UPLODER-NAME` |
+| `{{BASEMODEL}}/{{NSFW}}/{{USERNAME}}` | like `SDXL_1_0/nsfw/[UPLODER-NAME]` or `SDXL_1_0/[UPLODER-NAME]` |
 | `any/{{BASEMODEL}}/folder` | like `any/SDXL_1_0/folder` or `any/Pony/folder` |
