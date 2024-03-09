@@ -9,6 +9,7 @@ Subfolders can be set by referring to model information. The model information c
 | USERNAME | Creator username becomes subfolder name. Characters that cannot be used in file name are replaced with `_`. |
 | MODELNAME | Model name becomes subfolder name. |
 | MODELID | Model ID becomes subfolder name. |
+| VERSIONNAME | Version name becomes subfolder name. |
 | VERSIONID | Version ID becomes subfolder name. Spaces are replaced with `_` |
 # Examples
 | example | description |
