@@ -11,6 +11,7 @@ Empty string `""` becomes base path.
 | TextualInversion | embeddings/ or `--embeddings-dir` setting |  |
 | LORA | `models_path`/Lora or `--lora-dir` setting | |
 | LoCon | `models_path`/LyCORIS or `--lyco_dir`,`--lyco_dir_backcompat` setting |  |
+| DoRA | `_DoRA` under LORA folder | |
 | Hypernetwork | `models_path`/hypernetworks or `--hypernetwork_dir` setting |  |
 | AestheticGradient | extensions/stable-diffusion-webui-aesthetic-gradients/aesthetic_embeddings |  |
 | Controlnet | `models_path` |  |
@@ -29,6 +30,7 @@ Default setting example
  "TextualInversion": "",
  "LORA": "",
  "LoCon": "",
+ "DoRA": "",
  "Hypernetwork": "",
  "AestheticGradient": "",
  "Controlnet": "ControlNet",
