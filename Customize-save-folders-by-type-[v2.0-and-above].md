@@ -14,7 +14,7 @@ Default setting example
  "LoCon": "Lora/_LyCORIS",
  "DoRA": "Lora/_DoRA",
  "Hypernetwork": "hypernetworks",
- "AestheticGradient": "../extensions/stable-diffusion-webui-aesthetic-gradients/aesthetic_embeddings",
+ "AestheticGradient": "extensions/stable-diffusion-webui-aesthetic-gradients/aesthetic_embeddings",
  "Controlnet": "ControlNet",
  "Upscaler": "OtherModels/Upscaler",
  "MotionModule": "OtherModels/MotionModule",
